@@ -1,0 +1,4 @@
+displayName = Scripture Beta
+author = YourName
+version = 0.18
+buildIgnore = *.csproj, *.user, obj\*, bin\*, .vs\*, tools\*

@@ -1,0 +1,770 @@
+Items: {
+	RustedPitSeal: {
+		Tooltip: ""
+		DisplayName: Rusted Pit Seal
+	}
+
+	QuillOfDualities: {
+		Tooltip: Each hit alternates between holy fire and hellfire
+		DisplayName: Quill of Dualities
+	}
+
+	KeyToThePit: {
+		Tooltip:
+			'''
+			Swings loose shadow locusts
+			Right click to hurl it on its chain
+			'''
+		DisplayName: Key to the Bottomless Pit
+	}
+
+	FallenChariotWings: {
+		Tooltip: Hold DOWN and JUMP to hover briefly
+		DisplayName: Wing of the Fallen Chariot
+	}
+
+	CrackedMirror: {
+		Tooltip:
+			'''
+			Summons the Human Self once the Twin Scribes have been defeated
+			Defeating it kills you too, and leaves a Chaos Soul
+			'''
+		DisplayName: Cracked Mirror
+	}
+
+	CrackedChariotWheel: {
+		Tooltip: ""
+		DisplayName: Cracked Chariot Wheel
+	}
+
+	CompassOfOrder: {
+		Tooltip:
+			'''
+			Summons rotating rings of eyes around you
+			The eyes strike what they touch and fire at nearby enemies
+			'''
+		DisplayName: The Compass of Order
+	}
+
+	BlankLedger: {
+		Tooltip:
+			'''
+			Summons the Twin Scribes
+			Use on the surface between the Fallen City and the Hellbreach
+			'''
+		DisplayName: Blank Ledger
+	}
+
+	ShacklesOfTheAbyss: {
+		DisplayName: Shackles of the Abyss
+		Tooltip:
+			'''
+			The closer you are to an enemy, the stronger you grow
+			Up to 20% increased melee damage and 10 defense
+			'''
+	}
+
+	UnwrittenPage: {
+		DisplayName: The Unwritten Page
+		Tooltip: Writes something different every time
+	}
+
+	AgapiteAxe: {
+		DisplayName: Agapite Axe
+		Tooltip: ""
+	}
+
+	AgapiteBow: {
+		DisplayName: Agapite Bow
+		Tooltip: ""
+	}
+
+	AgapiteBreastplate: {
+		DisplayName: Agapite Breastplate
+		Tooltip: ""
+	}
+
+	AgapiteHammer: {
+		DisplayName: Agapite Hammer
+		Tooltip: ""
+	}
+
+	AgapiteHelmet: {
+		DisplayName: Agapite Helmet
+		Tooltip: ""
+	}
+
+	AgapiteLeggings: {
+		DisplayName: Agapite Leggings
+		Tooltip: ""
+	}
+
+	AgapitePickaxe: {
+		DisplayName: Agapite Pickaxe
+		Tooltip: ""
+	}
+
+	AgapiteStaff: {
+		DisplayName: Agapite Staff
+		Tooltip: ""
+	}
+
+	AgapiteSword: {
+		DisplayName: Agapite Sword
+		Tooltip: ""
+	}
+
+	AquaviteAxe: {
+		DisplayName: Aquavite Axe
+		Tooltip: ""
+	}
+
+	AquaviteBow: {
+		DisplayName: Aquavite Bow
+		Tooltip: ""
+	}
+
+	AquaviteBreastplate: {
+		DisplayName: Aquavite Breastplate
+		Tooltip: ""
+	}
+
+	AquaviteHammer: {
+		DisplayName: Aquavite Hammer
+		Tooltip: ""
+	}
+
+	AquaviteHelmet: {
+		DisplayName: Aquavite Helmet
+		Tooltip: ""
+	}
+
+	AquaviteLeggings: {
+		DisplayName: Aquavite Leggings
+		Tooltip: ""
+	}
+
+	AquavitePickaxe: {
+		DisplayName: Aquavite Pickaxe
+		Tooltip: ""
+	}
+
+	AquaviteStaff: {
+		DisplayName: Aquavite Staff
+		Tooltip: ""
+	}
+
+	AquaviteSword: {
+		DisplayName: Aquavite Sword
+		Tooltip: ""
+	}
+
+	CindriteAxe: {
+		DisplayName: Cindrite Axe
+		Tooltip: ""
+	}
+
+	CindriteBow: {
+		DisplayName: Cindrite Bow
+		Tooltip: ""
+	}
+
+	CindriteBreastplate: {
+		DisplayName: Cindrite Breastplate
+		Tooltip: ""
+	}
+
+	CindriteHammer: {
+		DisplayName: Cindrite Hammer
+		Tooltip: ""
+	}
+
+	CindriteHelmet: {
+		DisplayName: Cindrite Helmet
+		Tooltip: ""
+	}
+
+	CindriteLeggings: {
+		DisplayName: Cindrite Leggings
+		Tooltip: ""
+	}
+
+	CindritePickaxe: {
+		DisplayName: Cindrite Pickaxe
+		Tooltip: ""
+	}
+
+	CindriteStaff: {
+		DisplayName: Cindrite Staff
+		Tooltip: ""
+	}
+
+	CindriteSword: {
+		DisplayName: Cindrite Sword
+		Tooltip: ""
+	}
+
+	DeliriteAxe: {
+		DisplayName: Delirite Axe
+		Tooltip: ""
+	}
+
+	DeliriteBow: {
+		DisplayName: Delirite Bow
+		Tooltip: ""
+	}
+
+	DeliriteBreastplate: {
+		DisplayName: Delirite Breastplate
+		Tooltip: ""
+	}
+
+	DeliriteHammer: {
+		DisplayName: Delirite Hammer
+		Tooltip: ""
+	}
+
+	DeliriteHelmet: {
+		DisplayName: Delirite Helmet
+		Tooltip: ""
+	}
+
+	DeliriteLeggings: {
+		DisplayName: Delirite Leggings
+		Tooltip: ""
+	}
+
+	DeliritePickaxe: {
+		DisplayName: Delirite Pickaxe
+		Tooltip: ""
+	}
+
+	DeliriteStaff: {
+		DisplayName: Delirite Staff
+		Tooltip: ""
+	}
+
+	DeliriteSword: {
+		DisplayName: Delirite Sword
+		Tooltip: ""
+	}
+
+	ElpiditeAxe: {
+		DisplayName: Elpidite Axe
+		Tooltip: ""
+	}
+
+	ElpiditeBow: {
+		DisplayName: Elpidite Bow
+		Tooltip: ""
+	}
+
+	ElpiditeBreastplate: {
+		DisplayName: Elpidite Breastplate
+		Tooltip: ""
+	}
+
+	ElpiditeHammer: {
+		DisplayName: Elpidite Hammer
+		Tooltip: ""
+	}
+
+	ElpiditeHelmet: {
+		DisplayName: Elpidite Helmet
+		Tooltip: ""
+	}
+
+	ElpiditeLeggings: {
+		DisplayName: Elpidite Leggings
+		Tooltip: ""
+	}
+
+	ElpiditePickaxe: {
+		DisplayName: Elpidite Pickaxe
+		Tooltip: ""
+	}
+
+	ElpiditeStaff: {
+		DisplayName: Elpidite Staff
+		Tooltip: ""
+	}
+
+	ElpiditeSword: {
+		DisplayName: Elpidite Sword
+		Tooltip: ""
+	}
+
+	FulmeniteAxe: {
+		DisplayName: Fulmenite Axe
+		Tooltip: ""
+	}
+
+	FulmeniteBow: {
+		DisplayName: Fulmenite Bow
+		Tooltip: ""
+	}
+
+	FulmeniteBreastplate: {
+		DisplayName: Fulmenite Breastplate
+		Tooltip: ""
+	}
+
+	FulmeniteHammer: {
+		DisplayName: Fulmenite Hammer
+		Tooltip: ""
+	}
+
+	FulmeniteHelmet: {
+		DisplayName: Fulmenite Helmet
+		Tooltip: ""
+	}
+
+	FulmeniteLeggings: {
+		DisplayName: Fulmenite Leggings
+		Tooltip: ""
+	}
+
+	FulmenitePickaxe: {
+		DisplayName: Fulmenite Pickaxe
+		Tooltip: ""
+	}
+
+	FulmeniteStaff: {
+		DisplayName: Fulmenite Staff
+		Tooltip: ""
+	}
+
+	FulmeniteSword: {
+		DisplayName: Fulmenite Sword
+		Tooltip: ""
+	}
+
+	GloomiteAxe: {
+		DisplayName: Gloomite Axe
+		Tooltip: ""
+	}
+
+	GloomiteBow: {
+		DisplayName: Gloomite Bow
+		Tooltip: ""
+	}
+
+	GloomiteBreastplate: {
+		DisplayName: Gloomite Breastplate
+		Tooltip: ""
+	}
+
+	GloomiteHammer: {
+		DisplayName: Gloomite Hammer
+		Tooltip: ""
+	}
+
+	GloomiteHelmet: {
+		DisplayName: Gloomite Helmet
+		Tooltip: ""
+	}
+
+	GloomiteLeggings: {
+		DisplayName: Gloomite Leggings
+		Tooltip: ""
+	}
+
+	GloomitePickaxe: {
+		DisplayName: Gloomite Pickaxe
+		Tooltip: ""
+	}
+
+	GloomiteStaff: {
+		DisplayName: Gloomite Staff
+		Tooltip: ""
+	}
+
+	GloomiteSword: {
+		DisplayName: Gloomite Sword
+		Tooltip: ""
+	}
+
+	IriteAxe: {
+		DisplayName: Irite Axe
+		Tooltip: ""
+	}
+
+	IriteBow: {
+		DisplayName: Irite Bow
+		Tooltip: ""
+	}
+
+	IriteBreastplate: {
+		DisplayName: Irite Breastplate
+		Tooltip: ""
+	}
+
+	IriteHammer: {
+		DisplayName: Irite Hammer
+		Tooltip: ""
+	}
+
+	IriteHelmet: {
+		DisplayName: Irite Helmet
+		Tooltip: ""
+	}
+
+	IriteLeggings: {
+		DisplayName: Irite Leggings
+		Tooltip: ""
+	}
+
+	IritePickaxe: {
+		DisplayName: Irite Pickaxe
+		Tooltip: ""
+	}
+
+	IriteStaff: {
+		DisplayName: Irite Staff
+		Tooltip: ""
+	}
+
+	IriteSword: {
+		DisplayName: Irite Sword
+		Tooltip: ""
+	}
+
+	MaliciteAxe: {
+		DisplayName: Malicite Axe
+		Tooltip: ""
+	}
+
+	MaliciteBow: {
+		DisplayName: Malicite Bow
+		Tooltip: ""
+	}
+
+	MaliciteBreastplate: {
+		DisplayName: Malicite Breastplate
+		Tooltip: ""
+	}
+
+	MaliciteHammer: {
+		DisplayName: Malicite Hammer
+		Tooltip: ""
+	}
+
+	MaliciteHelmet: {
+		DisplayName: Malicite Helmet
+		Tooltip: ""
+	}
+
+	MaliciteLeggings: {
+		DisplayName: Malicite Leggings
+		Tooltip: ""
+	}
+
+	MalicitePickaxe: {
+		DisplayName: Malicite Pickaxe
+		Tooltip: ""
+	}
+
+	MaliciteStaff: {
+		DisplayName: Malicite Staff
+		Tooltip: ""
+	}
+
+	MaliciteSword: {
+		DisplayName: Malicite Sword
+		Tooltip: ""
+	}
+
+	SophiteAxe: {
+		DisplayName: Sophite Axe
+		Tooltip: ""
+	}
+
+	SophiteBow: {
+		DisplayName: Sophite Bow
+		Tooltip: ""
+	}
+
+	SophiteBreastplate: {
+		DisplayName: Sophite Breastplate
+		Tooltip: ""
+	}
+
+	SophiteHammer: {
+		DisplayName: Sophite Hammer
+		Tooltip: ""
+	}
+
+	SophiteHelmet: {
+		DisplayName: Sophite Helmet
+		Tooltip: ""
+	}
+
+	SophiteLeggings: {
+		DisplayName: Sophite Leggings
+		Tooltip: ""
+	}
+
+	SophitePickaxe: {
+		DisplayName: Sophite Pickaxe
+		Tooltip: ""
+	}
+
+	SophiteStaff: {
+		DisplayName: Sophite Staff
+		Tooltip: ""
+	}
+
+	SophiteSword: {
+		DisplayName: Sophite Sword
+		Tooltip: ""
+	}
+
+	HeavenKey: {
+		DisplayName: Heaven Key
+		Tooltip: ""
+	}
+
+	HellKey: {
+		DisplayName: Hell Key
+		Tooltip: ""
+	}
+
+	AngelDust: {
+		DisplayName: Angel Dust
+		Tooltip: ""
+	}
+
+	AngelSoul: {
+		DisplayName: Angel Soul
+		Tooltip: ""
+	}
+
+	ChaosSoul: {
+		DisplayName: Chaos Soul
+		Tooltip: Combine with a Shattered Seal and three Angel or Devil Souls at an altar
+	}
+
+	DevilSoul: {
+		DisplayName: Devil Soul
+		Tooltip: ""
+	}
+
+	DustOfDespair: {
+		DisplayName: Dust of Despair
+		Tooltip: ""
+	}
+
+	ShatteredSeal: {
+		DisplayName: Shattered Seal
+		Tooltip: Once used to lock the realms away from mortal hands.
+	}
+
+	AgapiteOre: {
+		DisplayName: Agapite Ore
+		Tooltip: ""
+	}
+
+	AquaviteOre: {
+		DisplayName: Aquavite Ore
+		Tooltip: ""
+	}
+
+	CindriteOre: {
+		DisplayName: Cindrite Ore
+		Tooltip: ""
+	}
+
+	DeliriteOre: {
+		DisplayName: Delirite Ore
+		Tooltip: ""
+	}
+
+	ElpiditeOre: {
+		DisplayName: Elpidite Ore
+		Tooltip: ""
+	}
+
+	FulmeniteOre: {
+		DisplayName: Fulmenite Ore
+		Tooltip: ""
+	}
+
+	GloomiteOre: {
+		DisplayName: Gloomite Ore
+		Tooltip: ""
+	}
+
+	IriteOre: {
+		DisplayName: Irite Ore
+		Tooltip: ""
+	}
+
+	MaliciteOre: {
+		DisplayName: Malicite Ore
+		Tooltip: ""
+	}
+
+	SophiteOre: {
+		DisplayName: Sophite Ore
+		Tooltip: ""
+	}
+
+	AgapiteWings: {
+		DisplayName: Agapite Wings
+		Tooltip: ""
+	}
+
+	AquaviteWings: {
+		DisplayName: Aquavite Wings
+		Tooltip: ""
+	}
+
+	CindriteWings: {
+		DisplayName: Cindrite Wings
+		Tooltip: ""
+	}
+
+	DeliriteWings: {
+		DisplayName: Delirite Wings
+		Tooltip: ""
+	}
+
+	ElpiditeWings: {
+		DisplayName: Elpidite Wings
+		Tooltip: ""
+	}
+
+	FulmeniteWings: {
+		DisplayName: Fulmenite Wings
+		Tooltip: ""
+	}
+
+	GloomiteWings: {
+		DisplayName: Gloomite Wings
+		Tooltip: ""
+	}
+
+	IriteWings: {
+		DisplayName: Irite Wings
+		Tooltip: ""
+	}
+
+	MaliciteWings: {
+		DisplayName: Malicite Wings
+		Tooltip: ""
+	}
+
+	SophiteWings: {
+		DisplayName: Sophite Wings
+		Tooltip: ""
+	}
+}
+
+Buffs: {
+	Sanctified: {
+		Description: Mods.ScriptureMod.Buffs.Sanctified.Description
+		DisplayName: Sanctified
+	}
+
+	OrderedEyesBuff: {
+		Description: Mods.ScriptureMod.Buffs.OrderedEyesBuff.Description
+		DisplayName: Ordered Eyes Buff
+	}
+
+	HolyFire: {
+		Description: Mods.ScriptureMod.Buffs.HolyFire.Description
+		DisplayName: Holy Fire
+	}
+}
+
+OreMapNames: {
+	SophiteOreTile: Sophite Ore
+	MaliciteOreTile: Malicite Ore
+	IriteOreTile: Irite Ore
+	GloomiteOreTile: Gloomite Ore
+	FulmeniteOreTile: Fulmenite Ore
+	ElpiditeOreTile: Elpidite Ore
+	DeliriteOreTile: Delirite Ore
+	CindriteOreTile: Cindrite Ore
+	AquaviteOreTile: Aquavite Ore
+	AgapiteOreTile: Agapite Ore
+}
+
+Biomes: {
+	ZionBiome: {
+		TownNPCDialogueName: the Zion Biome
+		DisplayName: Zion Biome
+	}
+
+	SkyCityBiome: {
+		TownNPCDialogueName: the Sky City Biome
+		DisplayName: Sky City Biome
+	}
+
+	HellCityBiome: {
+		TownNPCDialogueName: the Hell City Biome
+		DisplayName: Hell City Biome
+	}
+
+	Hellbreach: {
+		TownNPCDialogueName: the Hellbreach
+		DisplayName: Hellbreach
+	}
+
+	FallenCity: {
+		DisplayName: Fallen City
+		TownNPCDialogueName: the Fallen City
+	}
+}
+
+NPCs: {
+	Angel.DisplayName: Angel
+	Abaddon.DisplayName: Abaddon, The Keybearer of the Pit
+	HumanSelf.DisplayName: The Human Self
+	Metatron.DisplayName: Metatron, Scribe of Life
+	Ophanim.DisplayName: Ophanim, The Shattered Throne
+	Samael.DisplayName: Samael, Scribe of Death
+	CityWarden.DisplayName: City Warden
+	Devil.DisplayName: Devil
+	BreachImp.DisplayName: Breach Imp
+	BrokenOphan.DisplayName: Broken Ophan
+	CinderHusk.DisplayName: Cinder Husk
+	FallenCherub.DisplayName: Fallen Cherub
+	Hellhound.DisplayName: Hellhound
+	ShatteredSentinel.DisplayName: Shattered Sentinel
+}
+
+Projectiles: {
+	AgapiteBolt.DisplayName: Agapite Bolt
+	AquaviteBolt.DisplayName: Aquavite Bolt
+	AbyssRift.DisplayName: Abyss Rift
+	AshFlood.DisplayName: Ash Flood
+	BrokenRing.DisplayName: Broken Ring
+	ChaosBolt.DisplayName: Chaos Bolt
+	GoldenGlass.DisplayName: Golden Glass
+	HangingChain.DisplayName: Hanging Chain
+	HolyBeam.DisplayName: Holy Beam
+	HolyFireWheel.DisplayName: Holy Fire Wheel
+	KeySlash.DisplayName: Key Slash
+	OrderedEye.DisplayName: Ordered Eye
+	OrderedEyeBolt.DisplayName: Ordered Eye Bolt
+	PitKeyFlail.DisplayName: Pit Key Flail
+	PitLocust.DisplayName: Pit Locust
+	QuillScythe.DisplayName: Quill Scythe
+	ReflectedShot.DisplayName: Reflected Shot
+	ScribeGlyph.DisplayName: Scribe Glyph
+	ScribeLight.DisplayName: Scribe Light
+	ShadowLocust.DisplayName: Shadow Locust
+	WardenChain.DisplayName: Warden Chain
+	WeepingEyeBolt.DisplayName: Weeping Eye Bolt
+	ChaosInk.DisplayName: Chaos Ink
+	CindriteBolt.DisplayName: Cindrite Bolt
+	DeliriteBolt.DisplayName: Delirite Bolt
+	ElpiditeBolt.DisplayName: Elpidite Bolt
+	FulmeniteBolt.DisplayName: Fulmenite Bolt
+	GloomiteBolt.DisplayName: Gloomite Bolt
+	IriteBolt.DisplayName: Irite Bolt
+	MaliciteBolt.DisplayName: Malicite Bolt
+	QuillThrust.DisplayName: Quill Thrust
+	SophiteBolt.DisplayName: Sophite Bolt
+}
